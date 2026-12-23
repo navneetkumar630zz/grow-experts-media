@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://growexpertsmedia.com/sitemap.xml
+Sitemap: https://www.growexpertsmedia.com/sitemap.xml
