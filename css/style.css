@@ -574,3 +574,16 @@ p.vm-note { margin: 24px 0 0; padding-top: 22px; border-top: 1px solid var(--bor
   .form-submit { justify-self: stretch; }
   .map-frame { aspect-ratio: 1 / 1; }
 }
+
+/* Floating WhatsApp contact button */
+.whatsapp-button {
+  position: fixed; right: 24px; bottom: max(24px, env(safe-area-inset-bottom)); z-index: 110;
+  display: grid; width: 60px; height: 60px; place-items: center; border-radius: 50%;
+  background: #25d366; color: #fff; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.whatsapp-button svg { width: 30px; height: 30px; fill: currentColor; }
+.whatsapp-button:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28); }
+@media (max-width: 640px) {
+  .whatsapp-button { right: 18px; width: 56px; height: 56px; }
+}
